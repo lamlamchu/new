@@ -1,0 +1,3 @@
+{"sessionId":"656bb1","hypothesisId":"H1","location":"Program.cs:startup","message":"Backend started","data":{"isDevelopment":true},"timestamp":1772324862735}
+{"sessionId":"656bb1","hypothesisId":"H1","location":"Program.cs:emails/pending","message":"Handler hit","data":{},"timestamp":1772324895730}
+{"sessionId":"656bb1","hypothesisId":"H1","location":"Program.cs:emails/pending","message":"Handler hit","data":{},"timestamp":1772325188966}

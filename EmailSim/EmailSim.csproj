@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <!-- 排除 Unity 子專案與其他練習檔，只編譯本 ASP.NET 專案 -->
+  <ItemGroup>
+    <Compile Remove="HTE12-main\**\*.cs" />
+    <Compile Remove="Count_Program.cs" />
+    <Compile Remove="Stack.cs" />
+    <Compile Remove="AI_agent_Program.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.3" />
+  </ItemGroup>
+
+</Project>
